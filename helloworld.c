@@ -2,6 +2,7 @@
 #include "./include/myinclude.h"
 
 int main(){
+            // Version BRANCHB: alternative implementation
             f();
       return 0;
 }
